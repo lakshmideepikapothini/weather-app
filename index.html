@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weather Forecast</title>
+    <link rel="icon" type="image/png" href="climate.jpg">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <h1> 🌤️CloudWatch</h1>
+
+    <div id="weatherAnimation"></div>
+
+    <div class="container">
+        <input type="text" id="cityInput" placeholder="Enter a city (e.g. London) or city,country (e.g. London,UK)">
+        <button onclick="getWeather()">Search</button>
+
+        <div id="weather"></div>
+        <div id="forecastContainer"></div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
